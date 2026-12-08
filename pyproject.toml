@@ -7,7 +7,20 @@ authors = [
     { name = "juliagreene2001", email = "julia.greene1963@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "scipy",
+    "sentencepiece",
+    "tabulate",
+    "threadpoolctl",
+    "torch",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
 
 [project.scripts]
 language-classifier-modeling = "language_classifier_modeling:main"

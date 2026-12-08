@@ -1,0 +1,150 @@
+{
+  "tokenizer": "byte",
+  "arm": "tuned",
+  "seed": 0,
+  "architecture": "dense",
+  "dim": 128,
+  "lr": 0.01,
+  "weight_decay": 0.0,
+  "sparsity_weight": 0.0,
+  "batch_size": 256,
+  "patience": 5,
+  "max_epochs": 60,
+  "best_epoch": 11,
+  "best_val_loss": 2.8305138683319093,
+  "best_val_recon_loss": 2.8305138683319093,
+  "best_val_active_frac": 1.0,
+  "epochs_run": 16,
+  "total_runtime_seconds": 65.03285193443298,
+  "seconds_per_epoch": 4.0645532459020615,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.089526743207659,
+      "train_recon_loss": 3.089526743207659,
+      "val_loss": 2.886998243331909,
+      "val_recon_loss": 2.886998243331909,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.87254752431597,
+      "train_recon_loss": 2.87254752431597,
+      "val_loss": 2.865349858601888,
+      "val_recon_loss": 2.865349858601888,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.8515001828329902,
+      "train_recon_loss": 2.8515001828329902,
+      "val_loss": 2.8470402654012044,
+      "val_recon_loss": 2.8470402654012044,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.8431467928205216,
+      "train_recon_loss": 2.8431467928205216,
+      "val_loss": 2.8425110594431557,
+      "val_recon_loss": 2.8425110594431557,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.8385960129329137,
+      "train_recon_loss": 2.8385960129329137,
+      "val_loss": 2.8414655049641926,
+      "val_recon_loss": 2.8414655049641926,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.8341170283726282,
+      "train_recon_loss": 2.8341170283726282,
+      "val_loss": 2.841641305287679,
+      "val_recon_loss": 2.841641305287679,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.8327615029471263,
+      "train_recon_loss": 2.8327615029471263,
+      "val_loss": 2.8393738746643065,
+      "val_recon_loss": 2.8393738746643065,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.8310283620016916,
+      "train_recon_loss": 2.8310283620016916,
+      "val_loss": 2.844964288075765,
+      "val_recon_loss": 2.844964288075765,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 2.832149511064802,
+      "train_recon_loss": 2.832149511064802,
+      "val_loss": 2.83380477587382,
+      "val_recon_loss": 2.83380477587382,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.82663254737854,
+      "train_recon_loss": 2.82663254737854,
+      "val_loss": 2.8367918427785237,
+      "val_recon_loss": 2.8367918427785237,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.8255601106371198,
+      "train_recon_loss": 2.8255601106371198,
+      "val_loss": 2.8305138683319093,
+      "val_recon_loss": 2.8305138683319093,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.824518642425537,
+      "train_recon_loss": 2.824518642425537,
+      "val_loss": 2.831848684946696,
+      "val_recon_loss": 2.831848684946696,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 13,
+      "train_loss": 2.8257894706726074,
+      "train_recon_loss": 2.8257894706726074,
+      "val_loss": 2.8319132137298584,
+      "val_recon_loss": 2.8319132137298584,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 14,
+      "train_loss": 2.82256692477635,
+      "train_recon_loss": 2.82256692477635,
+      "val_loss": 2.8311364110310873,
+      "val_recon_loss": 2.8311364110310873,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 15,
+      "train_loss": 2.8236039747510637,
+      "train_recon_loss": 2.8236039747510637,
+      "val_loss": 2.8407854874928793,
+      "val_recon_loss": 2.8407854874928793,
+      "val_active_frac": 1.0
+    },
+    {
+      "epoch": 16,
+      "train_loss": 2.8272632108415876,
+      "train_recon_loss": 2.8272632108415876,
+      "val_loss": 2.8349866008758546,
+      "val_recon_loss": 2.8349866008758546,
+      "val_active_frac": 1.0
+    }
+  ]
+}

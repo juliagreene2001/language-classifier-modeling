@@ -1,0 +1,188 @@
+{
+  "architecture": "dense",
+  "screening_seed": 0,
+  "grid": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0
+    },
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0001
+    },
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0
+    },
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0001
+    }
+  ],
+  "methods": {
+    "byte": {
+      "candidates": [
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "val_loss": 2.8533471838633218
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "val_loss": 2.8533494504292807
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "val_loss": 2.833636376063029
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0001,
+          "val_loss": 2.8336385091145835
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 0.0,
+          "val_loss": 2.8305138683319093
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 0.0001,
+          "val_loss": 2.830516840616862
+        }
+      ],
+      "best": {
+        "lr": 0.01,
+        "weight_decay": 0.0,
+        "val_loss": 2.8305138683319093
+      }
+    },
+    "bpe": {
+      "candidates": [
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "val_loss": 3.530582548777262
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "val_loss": 3.5305954043070473
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "val_loss": 3.4617198371887206
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0001,
+          "val_loss": 3.461699193318685
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 0.0,
+          "val_loss": 3.4897958691914877
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 0.0001,
+          "val_loss": 3.4894673347473146
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "val_loss": 3.461699193318685
+      }
+    },
+    "unigram": {
+      "candidates": [
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "val_loss": 3.4832333246866862
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "val_loss": 3.483247089385986
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "val_loss": 3.4107511393229166
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0001,
+          "val_loss": 3.4107288042704265
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 0.0,
+          "val_loss": 3.445119082132975
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 0.0001,
+          "val_loss": 3.4450686264038084
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "val_loss": 3.4107288042704265
+      }
+    },
+    "char_ngram": {
+      "candidates": [
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "val_loss": 3.2222505887349446
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "val_loss": 3.2222876294453937
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "val_loss": 3.051095848083496
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0001,
+          "val_loss": 3.0510674730936684
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 0.0,
+          "val_loss": 3.0882769584655763
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 0.0001,
+          "val_loss": 3.088229554494222
+        }
+      ],
+      "best": {
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "val_loss": 3.0510674730936684
+      }
+    }
+  }
+}

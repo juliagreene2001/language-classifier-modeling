@@ -1,0 +1,22 @@
+{
+  "byte": {
+    "n_components_used": 128,
+    "reconstruction_err_": 64.4946402732668,
+    "vocab_size": 257
+  },
+  "bpe": {
+    "n_components_used": 128,
+    "reconstruction_err_": 308.36723803169315,
+    "vocab_size": 4000
+  },
+  "unigram": {
+    "n_components_used": 128,
+    "reconstruction_err_": 310.33796052165104,
+    "vocab_size": 4000
+  },
+  "char_ngram": {
+    "n_components_used": 128,
+    "reconstruction_err_": 352.1186800199584,
+    "vocab_size": 4002
+  }
+}

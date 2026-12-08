@@ -1,0 +1,156 @@
+{
+  "candidates": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.0003,
+      "val_loss": 2.8710455099741616,
+      "val_recon_loss": 2.831389010747274,
+      "val_active_frac": 0.7736783854166667
+    },
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.001,
+      "val_loss": 2.937160088221232,
+      "val_recon_loss": 2.8555257829030354,
+      "val_active_frac": 0.5917317708333333
+    },
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.003,
+      "val_loss": 3.051968158086141,
+      "val_recon_loss": 2.91481388092041,
+      "val_active_frac": 0.36259358723958335
+    },
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.0003,
+      "val_loss": 2.871031583150228,
+      "val_recon_loss": 2.831370855967204,
+      "val_active_frac": 0.7737687174479166
+    },
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.001,
+      "val_loss": 2.937164799372355,
+      "val_recon_loss": 2.85553316116333,
+      "val_active_frac": 0.5917228190104167
+    },
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.003,
+      "val_loss": 3.051979675292969,
+      "val_recon_loss": 2.914834728240967,
+      "val_active_frac": 0.36261637369791666
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.0003,
+      "val_loss": 2.800670649210612,
+      "val_recon_loss": 2.7585265096028646,
+      "val_active_frac": 0.6538126627604167
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.001,
+      "val_loss": 2.879452950159709,
+      "val_recon_loss": 2.7943881956736245,
+      "val_active_frac": 0.47924479166666667
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.003,
+      "val_loss": 2.9926913674672444,
+      "val_recon_loss": 2.8573717943827313,
+      "val_active_frac": 0.28445556640625
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.0003,
+      "val_loss": 2.8005954774220783,
+      "val_recon_loss": 2.758430585861206,
+      "val_active_frac": 0.65411865234375
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.001,
+      "val_loss": 2.879439729054769,
+      "val_recon_loss": 2.794383436838786,
+      "val_active_frac": 0.47933349609375
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.003,
+      "val_loss": 2.992707576751709,
+      "val_recon_loss": 2.85736167271932,
+      "val_active_frac": 0.28459798177083334
+    },
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.0003,
+      "val_loss": 2.752464942932129,
+      "val_recon_loss": 2.70644650777181,
+      "val_active_frac": 0.5232486979166666
+    },
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.001,
+      "val_loss": 2.841678860982259,
+      "val_recon_loss": 2.7528828048706053,
+      "val_active_frac": 0.3890738932291667
+    },
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "sparsity_weight": 0.003,
+      "val_loss": 2.963800147374471,
+      "val_recon_loss": 2.832092809677124,
+      "val_active_frac": 0.24157470703125
+    },
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.0003,
+      "val_loss": 2.7523671913146974,
+      "val_recon_loss": 2.7062668228149414,
+      "val_active_frac": 0.5239558919270834
+    },
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.001,
+      "val_loss": 2.8412063026428225,
+      "val_recon_loss": 2.752150761286418,
+      "val_active_frac": 0.3898006184895833
+    },
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0001,
+      "sparsity_weight": 0.003,
+      "val_loss": 2.963258899052938,
+      "val_recon_loss": 2.830920035044352,
+      "val_active_frac": 0.24162109375
+    }
+  ],
+  "best": {
+    "lr": 0.01,
+    "weight_decay": 0.0001,
+    "sparsity_weight": 0.001,
+    "val_loss": 2.8412063026428225,
+    "val_recon_loss": 2.752150761286418,
+    "val_active_frac": 0.3898006184895833
+  }
+}
